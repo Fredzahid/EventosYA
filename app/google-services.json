@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "854526685865",
+    "project_id": "eventosya-bb6e2",
+    "storage_bucket": "eventosya-bb6e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854526685865:android:9b656172ae4121bd2dafb8",
+        "android_client_info": {
+          "package_name": "com.example.eventosya"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "854526685865-kcehn57t6volhmad16jafj7n3vopj1fb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.eventosya",
+            "certificate_hash": "92662463139e287ee9b208692b6502b80def9a76"
+          }
+        },
+        {
+          "client_id": "854526685865-3nj0f6ti3lkji74gasu098e99bvngrv0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOVGJYu8w7iTSe1auBqA_654S5HN2ZwXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "854526685865-3nj0f6ti3lkji74gasu098e99bvngrv0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

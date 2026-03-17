@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">EventosYA</string>
+    <string name="default_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID</string>
+    <string name="tickets_title">Gestión de Entradas</string>
+    <string name="tickets_loading">Cargando órdenes...</string>
+    <string name="tickets_empty">No hay órdenes de compra registradas</string>
+    <string name="ticket_order_id">Orden: %s</string>
+</resources>
